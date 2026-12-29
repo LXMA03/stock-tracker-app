@@ -21,7 +21,7 @@ const SignIn = () => {
 
     const onSubmit = async (data: SignInFormData) => {
         try {
-            console.log(data);
+            console.log(data);  // remove later
         } catch (e) {
             console.error(e);
         }
@@ -36,10 +36,11 @@ const SignIn = () => {
                 <InputField
                     name="email"
                     label="Email"
+                    type="email"
                     placeholder="example@gmail.com"
                     register={register}
                     error={errors.email}
-                    validation={{ required: 'Email is required' , pattern: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: 'Invalid email address format' }}
+                    validation={{ required: 'Email is required' , pattern: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: 'Enter valid email address' }}
                 />
 
                 <InputField
